@@ -1,0 +1,36 @@
+# Environment variables (contains secrets)
+.env
+*.env.local
+
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+venv/
+ENV/
+.venv/
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Database (contains processed emails)
+mail2telegram.db
+*.db
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+
+# Generated logs and test cache
+*.log
+.pytest_cache/
